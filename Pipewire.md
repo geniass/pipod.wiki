@@ -19,6 +19,10 @@ https://hacks.mozilla.org/2017/02/headless-raspberry-pi-configuration-over-bluet
 
 
 ## Pacman
+
+### BT
+`apt install bluez-tools`
+
 `pacman -S pipewire-media-session pipewire-alsa pipewire-pulse`
 
 `systemctl --user enable --now pipewire pipewire.socket pipewire-pulse pipewire-media-session`
