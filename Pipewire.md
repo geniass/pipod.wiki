@@ -30,7 +30,10 @@ https://wiki.archlinux.org/title/PipeWire#Bluetooth_devices
 Still doesn't use wireplumber by default as of Debian 11.
 ```
 apt install libspa-0.2-bluetooth pipewire pipewire-audio-client-libraries
+
+touch /etc/pipewire/media-session.d/with-alsa
 ```
+
 
 Edit `/etc/pipewire/media-session.d/bluez-monitor.conf` and set `bluez5.autoswitch-profile = true`.
 
