@@ -35,6 +35,9 @@ sudo depmod
 
 
 ### Raspbian Pipewire
+https://www.collabora.com/news-and-blog/blog/2022/09/02/using-a-raspberry-pi-as-a-bluetooth-speaker-with-pipewire-wireplumber/
+
+
 https://wiki.archlinux.org/title/PipeWire#Bluetooth_devices
 
 Still doesn't use wireplumber by default as of Debian 11.
