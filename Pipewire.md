@@ -33,7 +33,7 @@ apt install libspa-0.2-bluetooth pipewire pipewire-audio-client-libraries
 
 touch /etc/pipewire/media-session.d/with-alsa
 
-cp /usr/share/doc/pipewire/examples/alsa.conf.d/99-pipewire-default.conf /etc/alsa/conf.d/
+cp /usr/share/doc/pipewire-audio-client-libraries/examples/alsa.conf.d/99-pipewire-default.conf /etc/alsa/conf.d/
 ```
 
 
