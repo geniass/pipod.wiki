@@ -12,6 +12,7 @@ Debian Bullseye
 
 
 ## Serial console over BT
+https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
 https://hacks.mozilla.org/2017/02/headless-raspberry-pi-configuration-over-bluetooth/
 
 
