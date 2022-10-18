@@ -1,6 +1,22 @@
 Attempting to replace pulseaudio crap with pipewire.
 
 
+Debian Bullseye
+
+
+## raspi-config
+1. Console auto-login
+2. Disable wait-for-network
+
+
+
+## Serial console over BT
+https://hacks.mozilla.org/2017/02/headless-raspberry-pi-configuration-over-bluetooth/
+
+
+
+
+## Pacman
 `pacman -S pipewire-media-session pipewire-alsa pipewire-pulse`
 
 `systemctl --user enable --now pipewire pipewire.socket pipewire-pulse pipewire-media-session`
