@@ -23,6 +23,18 @@ https://hacks.mozilla.org/2017/02/headless-raspberry-pi-configuration-over-bluet
 ### BT
 `apt install bluez-tools`
 
+
+### Raspbian Pipewire
+https://wiki.archlinux.org/title/PipeWire#Bluetooth_devices
+
+Still doesn't use wireplumber by default as of Debian 11.
+```
+apt install libspa-0.2-bluetooth
+```
+
+Edit `/etc/pipewire/media-session.d/bluez-monitor.conf` and set `bluez5.autoswitch-profile = true`.
+
+### Arch Pipewire
 `pacman -S pipewire-media-session pipewire-alsa pipewire-pulse`
 
 `systemctl --user enable --now pipewire pipewire.socket pipewire-pulse pipewire-media-session`
