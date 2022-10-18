@@ -7,6 +7,7 @@ Debian Bullseye
 ## raspi-config
 1. Console auto-login
 2. Disable wait-for-network
+3. Read-only mode (when ready): https://learn.adafruit.com/read-only-raspberry-pi
 
 
 
