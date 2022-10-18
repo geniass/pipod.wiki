@@ -16,6 +16,16 @@ https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
 https://hacks.mozilla.org/2017/02/headless-raspberry-pi-configuration-over-bluetooth/
 
 
+## ipod kernel module
+```
+apt install raspberrypi-kernel-headers
+
+...
+
+make
+sudo cp *.ko /lib/modules/$(uname -r)
+sudo depmod
+```
 
 
 ## Pacman
