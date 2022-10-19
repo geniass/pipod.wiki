@@ -52,6 +52,10 @@ cp /usr/share/doc/pipewire-audio-client-libraries/examples/alsa.conf.d/99-pipewi
 
 Edit `/etc/pipewire/media-session.d/bluez-monitor.conf` and set `bluez5.autoswitch-profile = true`.
 
+
+
+https://wiki.archlinux.org/title/PipeWire#Sound_does_not_automatically_switch_when_connecting_a_new_device
+
 ### Arch Pipewire
 `pacman -S pipewire-media-session pipewire-alsa pipewire-pulse`
 
