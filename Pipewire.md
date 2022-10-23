@@ -10,6 +10,9 @@ Debian Bullseye
 3. Read-only mode (when ready): https://learn.adafruit.com/read-only-raspberry-pi
 
 
+## Fast start
+1. `sudo systemctl disable dphys-swapfile keyboard-setup`
+
 
 ## Serial console over BT
 https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
