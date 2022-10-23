@@ -11,7 +11,16 @@ Debian Bullseye
 
 
 ## Fast start
-1. `sudo systemctl disable dphys-swapfile keyboard-setup`
+```
+systemctl disable dphys-swapfile.service
+systemctl disable apt-daily.service
+systemctl disable apt-daily.timer
+systemctl disable nfs-client.target
+systemctl disable remote-fs.target
+systemctl disable apt-daily-upgrade.timer
+systemctl disable nfs-config.service
+systemctl disable keyboard-setup
+```
 
 
 ## Serial console over BT
