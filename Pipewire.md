@@ -25,7 +25,9 @@ systemctl disable keyboard-setup
 
 ## Serial console over BT
 https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
-https://hacks.mozilla.org/2017/02/headless-raspberry-pi-configuration-over-bluetooth/
+```
+sudo apt install autoconf automake autotools-dev libtool
+```
 
 
 ## ipod kernel module
