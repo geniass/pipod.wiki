@@ -25,6 +25,7 @@ systemctl disable keyboard-setup
 
 ## Serial console over BT
 https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
+
 ```
 sudo apt install autoconf automake autotools-dev libtool
 ```
