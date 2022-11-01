@@ -20,7 +20,7 @@ systemctl disable remote-fs.target
 systemctl disable apt-daily-upgrade.timer
 systemctl disable nfs-config.service
 systemctl disable keyboard-setup
-
+systemctl disable modemmanager
 
 
 # only if the BT serial console is working
