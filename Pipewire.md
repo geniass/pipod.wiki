@@ -20,6 +20,12 @@ systemctl disable remote-fs.target
 systemctl disable apt-daily-upgrade.timer
 systemctl disable nfs-config.service
 systemctl disable keyboard-setup
+
+
+
+# only if the BT serial console is working
+systemctl disable wpa_supplicant
+systemctl disable systemd-timesyncd
 ```
 
 
