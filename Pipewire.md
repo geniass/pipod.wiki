@@ -36,6 +36,8 @@ https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
 sudo apt install autoconf automake autotools-dev libtool
 ```
 
+## BT Autoconnect
+https://github.com/jrouleau/bluetooth-autoconnect
 
 ## ipod kernel module
 ```
