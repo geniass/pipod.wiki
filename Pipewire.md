@@ -32,12 +32,16 @@ systemctl disable systemd-timesyncd
 ## Serial console over BT
 https://blog.habets.se/2022/02/SSH-over-Bluetooth-cleanly.html
 
+https://github.com/ThomasHabets/bthelper
+
 ```
 sudo apt install autoconf automake autotools-dev libtool
 ```
 
 ## BT Autoconnect
 https://github.com/jrouleau/bluetooth-autoconnect
+
+https://github.com/ThomasHabets/bthelper
 
 ## ipod kernel module
 ```
